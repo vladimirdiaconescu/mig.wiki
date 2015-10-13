@@ -18,4 +18,6 @@ The nanosleep commit <https://github.com/tudalex/mig/commit/ef6da4a838648725f8e4
 * ping
 
         {"class":"parameters","parameters":{"count":5,"destination":"google.com","destinationport":80,"protocol":"tcp","timeout":1}}
+* file
 
+        {"class":"parameters","parameters":{"searches":{"s1":{"paths":["/usr/bin"],"md5":["cf4eb543a119e87cb112785e2b62ccd0"]}}}}
