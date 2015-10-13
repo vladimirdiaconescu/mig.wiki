@@ -1,0 +1,25 @@
+###Ping###
+
+    clone
+    close
+    connect
+    epoll_create1
+    epoll_ctl
+    epoll_wait
+    exit_group
+    futex
+    getpeername
+    getsockname
+    getsockopt
+    mmap
+    mprotect
+    nanosleep
+    openat
+    read
+    rt_sigprocmask
+    sched_yield
+    select
+    setsockopt
+    socket
+    stat
+    write
