@@ -4,7 +4,7 @@ In order to compile just the mig-agent do
 
 The nanosleep commit <https://github.com/tudalex/mig/commit/ef6da4a838648725f8e465ccc13276444f3beb0a>
 
-##Oneliners##
+###Oneliners###
 * extracts all the syscalls for a "patched" mig-agent
 
         while (1); do cat ~/ping_test.json | sudo su root -c "strace ./mig-agent-latest -m ping -d 2>&1 >/dev/null" |sed -n -e '/nanosleep(/,$p' | grep -oP '^.*?\('|sort -u >> ~/syscalls10.txt; sleep 1; done;
@@ -14,7 +14,7 @@ The nanosleep commit <https://github.com/tudalex/mig/commit/ef6da4a838648725f8e4
         watch -n1 "cat ~/syscalls10.txt| sort -u|sed 's/(//g'"
 
 
-##Testing JSONs##
+###Testing JSONs###
 * ping
 
         {"class":"parameters","parameters":{"count":5,"destination":"google.com","destinationport":80,"protocol":"tcp","timeout":1}}
