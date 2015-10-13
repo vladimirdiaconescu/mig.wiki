@@ -13,3 +13,9 @@ The nanosleep commit <https://github.com/tudalex/mig/commit/ef6da4a838648725f8e4
 
         watch -n1 "cat ~/syscalls10.txt| sort -u|sed 's/(//g'"
 
+
+##Testing JSONs##
+* ping
+
+        {"class":"parameters","parameters":{"count":5,"destination":"google.com","destinationport":80,"protocol":"tcp","timeout":1}}
+
