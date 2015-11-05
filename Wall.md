@@ -21,3 +21,9 @@ The nanosleep commit <https://github.com/tudalex/mig/commit/ef6da4a838648725f8e4
 * file
 
         {"class":"parameters","parameters":{"searches":{"s1":{"paths":["/usr/bin"],"md5":["cf4eb543a119e87cb112785e2b62ccd0"]}}}}
+
+
+
+###Error response JSONs###
+
+    {"foundanything":true,"success":false,"elements":null,"statistics":null,"errors":["runtime error: invalid memory address or nil pointer dereference"]}
