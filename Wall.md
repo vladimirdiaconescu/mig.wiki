@@ -22,7 +22,13 @@ The nanosleep commit <https://github.com/tudalex/mig/commit/ef6da4a838648725f8e4
 
         {"class":"parameters","parameters":{"searches":{"s1":{"paths":["/usr/bin"],"md5":["cf4eb543a119e87cb112785e2b62ccd0"]}}}}
 
+* timedrift
 
+        {"class":"parameters","parameters":{"drift": "5s"}}
+
+* memory
+
+        {"class":"parameters","parameters":{"searches":{"somesearchlabel":{"names":["firefox"],"contents": ["some bogus content"]},                     "another_search": {"libraries": ["libssl"],"bytes": ["afd37df8b18462"],"options": {"matchall": true, "maxlength": 50000}}}}}
 
 ###Error response JSONs###
 
