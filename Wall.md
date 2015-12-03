@@ -30,6 +30,10 @@ The nanosleep commit <https://github.com/tudalex/mig/commit/ef6da4a838648725f8e4
 
         {"class":"parameters","parameters":{"searches":{"somesearchlabel":{"names":["firefox"],"contents": ["some bogus content"]},                     "another_search": {"libraries": ["libssl"],"bytes": ["afd37df8b18462"],"options": {"matchall": true, "maxlength": 50000}}}}}
 
+* netstat
+        {"class":"parameters","parameters":{"connectedip":["0.0.0.0/0"],"listeningport":["22"],"localip":["0.0.0.0/0"],"localmac":["^[0-9a-f]"],"neighborip":["0.0.0.0/0"],"neighbormac":["^[0-9a-f]"]}}
+
+
 ###Error response JSONs###
 
     {"foundanything":true,"success":false,"elements":null,"statistics":null,"errors":["runtime error: invalid memory address or nil pointer dereference"]}
